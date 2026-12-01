@@ -20,3 +20,16 @@ OrgPDF es una aplicación de Windows que organiza certificados PDF en carpetas p
 El formato es `CERT-<número>-<nombre_del_estudiante>.pdf`. Por ejemplo, `CERT-12345-ANA_PEREZ.pdf` se mueve a la carpeta `ANA PEREZ` y conserva su nombre original.
 
 OrgPDF procesa los PDF ubicados directamente en la carpeta seleccionada. Avisa cuando el total por estudiante es distinto de seis. Los archivos con formato desconocido y los duplicados permanecen en la carpeta de origen.
+
+## Vista de la aplicación
+
+![Ventana de OrgPDF después de organizar 12 certificados de ejemplo](orgpdf.png)
+
+## Demostración en video
+
+La demostración recorre la selección de la carpeta y muestra el resultado con dos estudiantes ficticios.
+
+![Demostración animada de cómo usar OrgPDF](tutorial.gif)
+
+[Descargar el video (AVI, 18 segundos)](tutorial.avi?raw=true)
+
